@@ -101,7 +101,7 @@ export function ProductCard({ product, index = 0 }: ProductCardProps) {
             whileHover={{ scale: 1.04 }}
           >
             <span className={`w-1.5 h-1.5 rounded-full ${rc.dot} animate-pulse`} />
-            Risk: {product.risk_score}/10
+            Risk: {product.risk_score}/100
           </motion.span>
 
           {/* View Details — animated arrow */}
